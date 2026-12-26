@@ -39,3 +39,9 @@ AI coding assistant (Muse) used to scaffold and write this codebase under the au
 
 ## Deploy (Vercel)
 Import repo → framework Next.js → env `EVAL_HOOKS=1` → Deploy. Note: in-memory store resets on cold start / is per-instance; see ARCHITECTURE.md for production persistence path.
+
+## Code0 exploration evidence
+This repository was explored with Frigga's Code0 VS Code extension for the Frigga
+Cloud PM Intern assessment. The full exploration log — structure map, workflows
+traced, friction found, and independent verification — is in
+[docs/CODE0-EXPLORATION.md](docs/CODE0-EXPLORATION.md).
